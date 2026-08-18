@@ -1,0 +1,7 @@
+<group name="windows,sysmon,powershell,">
+  <rule id="100100" level="10">
+    <if_group>sysmon_event1</if_group>
+    <field name="win.eventdata.image">powershell.exe$</field>
+    <description>PowerShell process creation detected by custom Sysmon rule</description>
+  </rule>
+</group>
