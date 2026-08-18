@@ -239,7 +239,7 @@ and reinforced the importance of context, correlation and evidence-based analyst
 
 The complete project report contains the laboratory setup, configuration steps, screenshots, event evidence, investigation timelines, analyst assessments, risk summaries and response recommendations.
 
-**[View the full SOC / SIEM Home Lab Investigation Report](./SOC-SIEM-Home-Lab-Investigation-Report.pdf)**
+**[View the full SOC / SIEM Home Lab Investigation Report](SOC-SIEM-Home-Lab-Investigation-Report.pdf.pdf)**
 
 ---
 
